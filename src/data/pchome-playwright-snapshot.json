@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 1,
+  "method": "Playwright + Microsoft Edge",
+  "startedAt": "2026-06-20T04:04:06.982Z",
+  "completedAt": "2026-06-20T04:04:19.368Z",
+  "source": {
+    "requestedUrl": "https://24h.pchome.com.tw/onsale/",
+    "finalUrl": "https://24h.pchome.com.tw/onsale/",
+    "httpStatus": 200,
+    "title": "限時瘋搶 - PChome 24h購物",
+    "access": "direct",
+    "limitation": null,
+    "error": null
+  },
+  "fallbackIndex": {
+    "query": "site:24h.pchome.com.tw/prod PChome 限時特價 618",
+    "status": "not-needed",
+    "error": null
+  },
+  "evidence": {
+    "productCount": 24,
+    "selectedProduct": {
+      "name": "25折充手機 平板 筆電麥多多 67W 氮化鎵3孔(2C+1A) 充電頭$388$1,590",
+      "url": "https://24h.pchome.com.tw/prod/DYBD00-1900HDP51",
+      "imageAlt": "麥多多 67W 氮化鎵3孔(2C+1A) 充電頭"
+    },
+    "products": [
+      {
+        "name": "25折充手機 平板 筆電麥多多 67W 氮化鎵3孔(2C+1A) 充電頭$388$1,590",
+        "url": "https://24h.pchome.com.tw/prod/DYBD00-1900HDP51",
+        "imageAlt": "麥多多 67W 氮化鎵3孔(2C+1A) 充電頭"
+      },
+      {
+        "name": "91折登記抽聯名好禮Kobo Libra Colour 7吋彩色電子書閱讀器$7,999$8,799",
+        "url": "https://24h.pchome.com.tw/prod/DCBR0F-A900HCLLE",
+        "imageAlt": "Kobo Libra Colour 7吋彩色電子書閱讀器"
+      },
+      {
+        "name": "18折附磁吸片/貼紙/線TOTU 10000mAh磁吸支架數顯快充行動電源$399$2,280",
+        "url": "https://24h.pchome.com.tw/prod/DYAO44-A900HW760",
+        "imageAlt": "TOTU 10000mAh磁吸支架數顯快充行動電源"
+      },
+      {
+        "name": "93折登記最高送500PXiaomi 小米手環 10$1,199$1,299",
+        "url": "https://24h.pchome.com.tw/prod/DYAIAO-A900IXDI5",
+        "imageAlt": "Xiaomi 小米手環 10"
+      },
+      {
+        "name": "28折靜音省電16坪淨化威技 一級能效AI 智慧聯網空氣清淨機$2,990$10,990",
+        "url": "https://24h.pchome.com.tw/prod/DMAUAJ-A900JHP9Q",
+        "imageAlt": "威技 一級能效AI 智慧聯網空氣清淨機"
+      },
+      {
+        "name": "77折限時狂降$12000iPhone Air 1TB$38,900/折後$50,900",
+        "url": "https://24h.pchome.com.tw/prod/DYAJIN-1900J84CB",
+        "imageAlt": "iPhone Air 1TB"
+      },
+      {
+        "name": "7折登記抽13000P幣樂高 DC超級英雄系列 76333 蝙蝠俠4 蝙蝠車$734$1,049",
+        "url": "https://24h.pchome.com.tw/prod/DEDJ10-A900JPKCH",
+        "imageAlt": "樂高 DC超級英雄系列 76333 蝙蝠俠4 蝙蝠車"
+      },
+      {
+        "name": "5折現省360元7-ELEVEN隨行取 琥珀小葉奶茶 (冰)共12杯$360$720",
+        "url": "https://24h.pchome.com.tw/prod/DBCRQ4-1900K2ROF",
+        "imageAlt": "7-ELEVEN隨行取 琥珀小葉奶茶 (冰)共12杯"
+      },
+      {
+        "name": "7折即買即用全台通用星巴克 大杯咖啡密斯朵$70$100",
+        "url": "https://24h.pchome.com.tw/prod/DBCRQC-A900K2UAI",
+        "imageAlt": "星巴克 大杯咖啡密斯朵"
+      },
+      {
+        "name": "89折馬達過熱防護大同 14吋直立風扇$790$890",
+        "url": "https://24h.pchome.com.tw/prod/DMABB4-A900HFATA",
+        "imageAlt": "大同 14吋直立風扇"
+      },
+      {
+        "name": "88折一杖兩用當椅子Ta-Da 泰達隨身椅 Pro 可坐式健走杖$2,618$2,980",
+        "url": "https://24h.pchome.com.tw/prod/DEBQOS-A900GPQ00",
+        "imageAlt": "Ta-Da 泰達隨身椅 Pro 可坐式健走杖"
+      },
+      {
+        "name": "73折登記抽按摩椅ON 歐恩金牌乳清蛋白2磅$1,299$1,799",
+        "url": "https://24h.pchome.com.tw/prod/DBDP01-A900GQVSV",
+        "imageAlt": "ON 歐恩金牌乳清蛋白2磅"
+      },
+      {
+        "name": "97折限時下殺Xiaomi 小米掃拖機器人 H50 Pro$10,618$10,999",
+        "url": "https://24h.pchome.com.tw/prod/DMBL53-A900JQLI9",
+        "imageAlt": "Xiaomi 小米掃拖機器人 H50 Pro"
+      },
+      {
+        "name": "78折滿618登記送100P3M除塵乾拖巾/除菌濕拖巾X12包(任選)$699$899",
+        "url": "https://24h.pchome.com.tw/prod/DAACBK-1900IV5HX",
+        "imageAlt": "3M除塵乾拖巾/除菌濕拖巾X12包(任選)"
+      },
+      {
+        "name": "92折16G/1TB SSD華碩 i7 RTX3050電競桌機$32,990$35,888",
+        "url": "https://24h.pchome.com.tw/prod/DSAAER-1900JUVBU",
+        "imageAlt": "華碩 i7 RTX3050電競桌機"
+      },
+      {
+        "name": "44折四層70寬全碳鋼 免組裝四層折疊置物架(二色可選)$699$1,599",
+        "url": "https://24h.pchome.com.tw/prod/DEBAM2-A900FPTEZ",
+        "imageAlt": "全碳鋼 免組裝四層折疊置物架(二色可選)"
+      },
+      {
+        "name": "77折登記送12%P幣TCL 50吋 T6C QLED 顯示器$9,999$12,990",
+        "url": "https://24h.pchome.com.tw/prod/DPADT3-A900J2KMA",
+        "imageAlt": "TCL 50吋 T6C QLED 顯示器"
+      },
+      {
+        "name": "92折滿千登記送$300P優樂碘 極致防護漱口水 1000ml$1,558$1,698",
+        "url": "https://24h.pchome.com.tw/prod/DAAL0P-A900J5ICL",
+        "imageAlt": "優樂碘 極致防護漱口水 1000ml"
+      },
+      {
+        "name": "8折優惠單杯64元/杯7-ELEVEN隨行取 大杯特選拿鐵咖啡(冰)共5杯$320$400",
+        "url": "https://24h.pchome.com.tw/prod/DBCRQ4-1900K2UG1",
+        "imageAlt": "7-ELEVEN隨行取 大杯特選拿鐵咖啡(冰)共5杯"
+      },
+      {
+        "name": "78折即買即用全台通用麥當勞大麥克+薯條(大)+冰蜂蜜奶茶券$164$212",
+        "url": "https://24h.pchome.com.tw/prod/DBCRQC-A900K0RZN",
+        "imageAlt": "麥當勞大麥克+薯條(大)+冰蜂蜜奶茶券"
+      },
+      {
+        "name": "98折登送最高1368PPOCO F8 Ultra 16GB/512GB$21,999$22,499",
+        "url": "https://24h.pchome.com.tw/prod/DYAWDJ-A900JF93O",
+        "imageAlt": "POCO F8 Ultra 16GB/512GB"
+      },
+      {
+        "name": "74折即買即用全台通用星巴克 中杯巧克力可可碎片星冰樂$95$130",
+        "url": "https://24h.pchome.com.tw/prod/DBCRQC-A900K2UA8",
+        "imageAlt": "星巴克 中杯巧克力可可碎片星冰樂"
+      },
+      {
+        "name": "61折加碼送5%P+快充線群加六開六插防雷擊抗搖擺延長線2.7m$399$659",
+        "url": "https://24h.pchome.com.tw/prod/DSAO16-A900AHEBZ",
+        "imageAlt": "群加六開六插防雷擊抗搖擺延長線2.7m"
+      },
+      {
+        "name": "精選輕鬆變焦螢幕可拆Insta360 Luna Ultra 標準套裝 公司貨$22,990",
+        "url": "https://24h.pchome.com.tw/prod/DGCF2R-A900K1AWF",
+        "imageAlt": "Insta360 Luna Ultra 標準套裝 公司貨"
+      }
+    ],
+    "productPage": {
+      "httpStatus": 200,
+      "finalUrl": "https://24h.pchome.com.tw/prod/DYBD00-1900HDP51",
+      "title": "Mcdodo 麥多多 67W GaN氮化鎵3孔(2C+1A) 插腳可收 快充器_支援筆電/平板/Switch/手機 - PChome 24h購物",
+      "textExcerpt": "綜合服務 最近看過 購物車 我的訂單 顧客中心 下載 APP 註冊 登入 全站 筆電 衛生紙 鍵盤 風扇 瞬熱飲水機 礦泉水 天然除蟲 充電器 平板 滴雞精 抗菌洗髮精 吸塵器 55吋電視 錄音筆 牙膏 掃地機器人 筋膜槍 飲水機 烘衣機 行車紀錄器 隨身碟 衣物抗菌 電競耳機 3C 周邊 筆電 通訊 數位 家電 日用 母嬰 食品 生活 居家 休閒 保健 美妝 時尚 書店 通訊 充電/傳輸 氮化鎵GaN快充器 氮化鎵GaN快充器 Mcdodo麥多多 67W GaN氮化鎵3孔(2C+1A) 插腳可收 快充器_支援筆電/平板/Switch/手機 PChome聯名卡 筆筆享最高6% 商品編號:DYBD00-1900HDP51 分享 複製連結 賣貴通報 【6/20一日限定25折】狂降$1202! Mcdodo 麥多多67W GaN氮化鎵3孔(2C+1A) 插腳可收 快充器_支援筆電/平板/Switch/手機 5.0 917則評價 限時瘋搶 特賣商品限時限量，敬請把握！ $388 $1,590 全新mini款體積 進化升級GaN5.0、傳導更快、發熱量更低！ 體積比前一代同功率GaN充電器更小、重量更輕！ 全電壓設計100-240V，各國旅遊皆適用! 選擇商品組合(需選 0/1 件) 組合商品無法單一退換貨，詳細說明請參考退換貨需知 Mcdodo 麥多多 67W GaN氮化鎵3孔(2C+1A) 插腳可收 快充器_支援筆電/平板/Switch/手機 請選擇規格 1 追蹤 加入購物車 立即購買 登記送 通訊指定品單筆滿額最高送2000P幣 登記送 單筆滿$350 登記送大杯冰美式咖啡單筆滿350元送【電子票券】大杯冰美式咖啡 登記送 【全家】純取貨/取貨付款單筆滿350元送(包)超柔超取衛生紙兌換券乙張(限量) 登記送 【618折扣戰】第三波限APP-全站指定單筆滿618元送女神應援卡一張(隨機出貨) 登記抽 綁定uniopen，滿4千登記抽50OP單筆滿4000元抽50 OP 登記抽 【618折扣戰】第三波限APP-全站指定單筆滿6000元抽100%P幣，最高10000P幣 看全部 付款方式 信用卡、無卡分期、行動支付，與其他多種方式 查看 PChome 聯名卡最高6%，新戶再享首刷禮800P 配送資訊 明早到貨 北北桃限定 7-11快速到貨 說明 PChome 倉庫出貨，24小時到貨 說明 可宅配到府，滿 $490 起免運 可超商取貨，滿 $350 起免運 可 i 郵箱取貨，滿 $290 起免運 充電/傳輸 Top 30 推薦 活動專區 手機配件滿額折300 犀牛盾限時88折 任選85折 充電配件 任選88折 充電配件 美國線聖 滿額95折 更多 折價券專區 充電/傳輸折價券商品 新品上架專區 充電/傳輸新上架商品 ✦快充指南✦ 本週推薦 GaN氮化鎵 行動電源 車用充電 iPhone充電 (20W up) 平板充電 (30W up) 氮化鎵GaN快充器 氮化鎵GaN快充器 限定組合推薦 140W up 120W up 100W up 90W up 66W up 65W up 45W up 40W up 30W up 20W up 1~2孔 3~多孔 支援記憶卡 支援HDMI 附多國轉接頭 氮化鎵行動電源/插頭 附線充電組 數字顯示功能 造型/顏色款 插腳可折疊 收線設計 扁平設計 延長線插座設計 原廠充電器 PD充電器 氮化鎵GaN快充器 PD充電器 100W up 60W up 45W up 30W up 20W up 18W up 1~2孔 3~多孔 原廠充電器 附線充電組 支援HDMI 電流/電壓顯示 插腳可折疊 造型/顏色款 USB/QC充電器 氮化鎵GaN快充器 萬國充電器 萬國轉接頭 USB/QC充電器 1~2孔 3~多孔 原廠充電器 附線充電組 電流/電壓顯示 品牌》熱門快搜 WitsPer 智選家 PhotoFast Maktar UKKO mimax米覓 更多 磁吸 / Magsafe 磁吸 / Magsafe 支援Magsafe Magsafe行動電源 車用磁吸支架 立架┃可立式 Qi 無線充電-功能 Qi2無線充電 Qi2 磁吸充電架 Qi 行動電源 支援MagSafe 支援多裝置 無線充電 更多 Qi 無線充電 Qi 無線充電 Qi 無線充車用架 無線充電接收器片 車用充電器 車用磁吸充電 車用充電器 MagSafe/磁吸 可充筆電 支援PD 更多 USB / AC延長線 USB插座 延長線 AC插座 延長線 儲存/備份/轉接 充電.備份 OTG轉接器 手機記憶卡相關 口袋相簿/手機備份 多卡讀卡機 穿戴充電器/座充 Apple Watch充電器/座 三星 穿戴充電器/座 ASUS 穿戴充電器/座 其他穿戴 充電器/座 穿戴 周邊配件 Hub/擴充/轉接 Hub / 擴充 / 集線器 HDMI / VGA轉接 RJ45 /LAN有線網路轉接 OTG轉接器 無線屏幕分享/電視棒 更多 充電/傳輸 配件 募資新品推薦 紅點/金點/設計獎 【通訊原廠品牌】 Xiaomi小米 SAMSUNG ASUS OPPO SONY 更多 【智選家專區】 WitsPer智選家 行動電源 Magsafe磁吸/Qi充電 充電器 / 快充頭 支架 更多 【PhotoFast】 PhotoFast 充電周邊 行動電源 MagSafe磁吸/充電器 蘋果/安卓備份方塊 備份方塊-授權款 更多 【Maktar】 Maktar 手機備份充電 本月推薦 Piconizer 口袋相簿 QubiiDuo 備份豆腐 氮化鎵GaN / 充電器 【mimax米覓】 mimax米覓 多功能行電 充電器/車充 磁吸無線充 固態行動電源 【Opro9】 Opro9 氮化鎵GaN/充電器 手機線材 品牌專區A-Z Apone ADAM 亞果元素 ANTIAN Golf hoco.浩酷 更多 銀行卡、行動支付 優惠總覽 立即查看 618指定日 星展PChome聯名卡 最高回饋36% 單筆分期滿50,000元 享5,000 P幣 綁定玉山Pi拍錢包信用卡 加碼回饋12.8% 單筆分期滿20,000元 送1,200 小樹點 玉山U Bear卡 最高3% 現金回饋 6/1-6/30 消費滿額 最高享5,000回饋 單筆分30期以上滿60,000元 贈6,000P幣 悠遊付單筆消費滿千 享最高8%回饋 6/1-6/30 消費滿額 最高領1,650回饋 持台新銀行信用卡分期交易享 8%台新Point回饋 6/1-6/30 單筆消費滿3,000元 贈50P幣 好康加購 Mcdodo 麥多多 67W GaN氮化鎵3孔(2C+1A) 插腳可收 快充器_支援筆電/平板/Switch/手機 $388 1 【旅行必備】附SIM卡針/3個卡槽蘋果/安卓/筆電USB短線-Type-C/Lightning/USB-A/Microo $149 請選擇規格 1 4 合 1 PD 60W Lightning/Type-C 快速充電傳輸線 1m (黑) $169 1 GoLF 極速 PD 100W 充電編織傳輸線 1m (黑) $179 1 全球旅行4種萬國 轉接頭-全電壓適用【英/歐/美/澳規】免盒裝「一體收納」-黑/白2色可選 $149 請選擇規格 1 GoLF 不須充電! 360°真空吸附磁吸手機支架 立即可用 $169 請選擇規格 1 選擇加購 0 件商品 一起購買 商品評價 5.0 共 917 則評價 5.0 97% 4.0 3% 3.0 0% 2.0 0% 1.0 0% 最相關 附圖片評價 李** 規格：白色 2025/06/27 3 包裝完整且妥善保護，商品本身不會因為體積太大影響其他插頭插座的使用，充電效率也很快速，若有需要會再回購。 + 2 黃** 規格：白色 2025/07/21 2 便宜好用。目前使用上沒遇到問題。 楊** 規格：黑色 2025/03/20 2 東西好用又穩定，還送了一條2m的USB線，讚。 1 2 3 4 5 ... 92 搜尋更多 #麥多多 #麥多多67w #mcdodo #mcdodo 67w #充電器 #充電座 #行動電源 商品詳情 規格說明 類型 氮化鎵 款式 3孔 效能 51W-100W 標準配備 商品盒裝內無附充電線 備註 本產品已通過BSMI標準檢驗局認證標準 並已投保國泰產物產品責任保險1000萬元 商品保固 1. 憑購買發票一年 2. 若因新品瑕疵需退換貨，請將包裝及配件完整保留後寄回 有以下情況者恕不保固： ．因泡水、受潮、撞擊、刮傷、拉扯所造成的損壞。 ．自行拆解毀損者。 ．錯用機型、拉拔方式錯誤等不當使用所造成的故障。 進口商: 唯福實業有限公司 地址: 台北市士林區承德路4段150號4樓 電話：02-2882-9898 BSMI許可字號:R35188 相關分類 通訊 氮化鎵 氮化鎵GaN快充器 氮化鎵GaN快充器 通訊 氮化鎵 氮化鎵GaN快充器 66W up 通訊 氮化鎵 氮化鎵GaN快充器 65W up 通訊 氮化鎵 氮化鎵GaN快充器 3~多孔 通訊 氮化鎵 氮化鎵GaN快充器 插腳可折疊 通訊 充電/傳輸 氮化鎵GaN快充器 氮化鎵GaN快充器 通訊 充電/傳輸 手機快充 通訊 充電/傳輸 筆電快充 通訊 充電/傳輸 氮化鎵快充支援Switch主機 查看更多 購物須知 查看 別人也看了 關於PChome24h 榮耀時刻 大事記 人才招募 隱私權聲明 服務條款 商品專櫃總覽 顧客權益 聯絡我們 常見Q&A 防詐騙宣導 退換貨說明 24h到貨說明 政令宣導 其他服務 PChome 書店 比比昂日本購物 旅遊 企業合作 招商專區 媒體聯繫 企業／大型採購 下載 PChome 24h購物 APP 網路家庭國際資訊股份有限公司 版權所有 轉載必究 PChome and PChome Online are trademarks of PChome Online Inc."
+    },
+    "indexedResearch": {
+      "competitors": {
+        "query": "麥多多 67W 氮化鎵3孔(2C+1A) 充電頭 Anker UGREEN Baseus 65W GaN 比較",
+        "httpStatus": 200,
+        "results": [
+          {
+            "title": "氮化鎵 - 氮化鎵-酷澎台灣官網",
+            "url": "https://duckduckgo.com/y.js?ad_domain=coupang.com&ad_provider=bingv7aa&ad_type=txad&click_metadata=QyzUTOSXMiBRBybj3mlStNrDkozTaHXAD19tgDOM8F6DMNdtUQwKEgfu5ZfwLOBdJbLH3C%2DsbSh9xXXzF5twckrhEEFFPFJCPJ1F8FNYnSSC9bb2KSlqhQX8Vd0WKx5vLD1pylrKLFwCdd0HVd5MDQ.aOf%2D%2DGjv4CBO%2DA6h5f7FIQ&rut=9c5c07f3f5de8eb6f6c5ea5ebf1ab59419688acf760a91f45e99b5b53a67de8c&u3=https%3A%2F%2Fwww.bing.com%2Faclick%3Fld%3De8fn71iRg9RoiJIbH6CVCUQzVUCUxs1QAq5at6PiC7u1eWB9aSPnyli5oh9s%2DDNP9MqX5Q1T2jgtr7fJwdMXw1E3mFaWQ_qxEmDOwE6k7KPDPbQ1Bb41JP7JbVisL%2DI_v2yna2DNNPj4hzw3yeMXozHKcrfSfHMtSku92PvAAekW%2DsgR28gQI08q_p2pZjSjiwSDnF1CKVKuIKvOg4C3TbWIAMMW0%26u%3DaHR0cHMlM2ElMmYlMmZjb3VwYW5nLm9uZWxpbmsubWUlMmZ5b3dRJTNmcGlkJTNkeWpzZWFyY2hfaW50JTI2YWZfYWRzZXRfaWQlM2QxMzI4MjEyNzk0NDcyMzk4JTI2YWZfY19pZCUzZDUyMzg5MTkxNyUyNmFmX2NoYW5uZWwlM2RzJTI2YWZfa2V5d29yZHMlM2QlZTYlYjAlYWUlZTUlOGMlOTYlZTklOGUlYjUlMjZhZl9zdWJfc2l0ZWlkJTNkJTI2YWZfc2l0ZWlkJTNkcyUyNmFmX3N1YjUlM2RZU0FEU1JQJTI2aXNfcmV0YXJnZXRpbmclM2R0cnVlJTI2YWZfcmVlbmdhZ2VtZW50X3dpbmRvdyUzZDdkJTI2YWZfY2xpY2tfbG9va2JhY2slM2Q3ZCUyNmFmX3IlM2RodHRwcyUyNTNBJTI1MkYlMjUyRmxpbmsudHcuY291cGFuZy5jb20lMjUyRmdsJTI1MkZ0dyUyNTJGWVNBRFNSUCUyNTNGcGFnZUtleSUyNTNEJTI1MjVFNiUyNTI1QjAlMjUyNUFFJTI1MjVFNSUyNTI1OEMlMjUyNTk2JTI1MjVFOSUyNTI1OEUlMjUyNUI1JTI1MjZjdGFnJTI1M0QlMjUyNUU2JTI1MjVCMCUyNTI1QUUlMjUyNUU1JTI1MjU4QyUyNTI1OTYlMjUyNUU5JTI1MjU4RSUyNTI1QjUlMjUyNmxwdGFnJTI1M0QlMjUyNUU2JTI1MjVCMCUyNTI1QUUlMjUyNUU1JTI1MjU4QyUyNTI1OTYlMjUyNUU5JTI1MjU4RSUyNTI1QjUlMjUyNnNwZWMlMjUzRDEwMzA0MDAxJTI1MjZjYW1wYWlnbmlkJTNkNTIzODkxOTE3JTI1MjZhZGdyb3VwaWQlM2QxMzI4MjEyNzk0NDcyMzk4JTI1MjZuZXR3b3JrJTNkcyUyNm1zY2xraWQlM2Q4MzIyODljYWUxYjcxNjA0MTQwNGUzZmNmMDg5ZTI0ZQ%26rlid%3D832289cae1b716041404e3fcf089e24e&vqd=4-85364075969414158173439465841482512372&iurl=%7B1%7DIG%3DC41EC1E92BA94B0EB4B7ABEF53222720%26CID%3D10485AD4D62D615B14BA4DAAD7DF609F%26ID%3DDevEx%2C5038.1",
+            "snippet": "精選熱門商品，嚴格把關品質，滿足日常每個需求，立即下單，享受高效生活. 更多高品質數碼家電，市場超低價，今天訂最快明天到"
+          },
+          {
+            "title": "67W GaN氮化鎵3孔 (2C+1A) 插腳可收 快充器_支援筆電/平板/Switch/手機",
+            "url": "https://24h.pchome.com.tw/prod/DYBD00-1900HDP51",
+            "snippet": "Mcdodo 麥多多 67W GaN氮化鎵3孔 (2C+1A) 插腳可收 快充器_支援筆電/平板/Switch/手機,全新mini款體積 進化升級GaN5.0、傳導更快、發熱量更低! ;體積比前一代同功率GaN充電器更小、重量更輕!"
+          },
+          {
+            "title": "Mcdodo 麥多多 67W GaN氮化鎵3孔 (2C+1A) 插腳可收 快充器_支援筆電/平板/Switch/手機",
+            "url": "https://24h.pchome.com.tw/prod/DYBD00-A900HBEDS",
+            "snippet": "Mcdodo 麥多多 67W GaN氮化鎵3孔 (2C+1A) 插腳可收 快充器_支援筆電/平板/Switch/手機,全新mini款體積 進化升級GaN5.0、傳導更快、發熱量更低! ;體積比前一代同功率GaN充電器更小、重量更輕!"
+          },
+          {
+            "title": "Mcdodo 67w的價格推薦 - 2026年6月 | 比價比個夠BigGo",
+            "url": "https://biggo.com.tw/s/Mcdodo%2067w/",
+            "snippet": "Mcdodo 67w價格與詳細規格比較，共142筆。還有Mcdodo 65w。現貨推薦與歷史價格一站比價，全網最便宜都在 BigGo!"
+          },
+          {
+            "title": "Mcdodo 麥多多 67W GaN 氮化鎵 3孔 (2C+1A) 插腳可收 快充器 充電器 充電頭 公司貨",
+            "url": "https://shopee.tw/Mcdodo-%E9%BA%A5%E5%A4%9A%E5%A4%9A-67W-GaN-%E6%B0%AE%E5%8C%96%E9%8E%B5-3%E5%AD%94(2C-1A)-%E6%8F%92%E8%85%B3%E5%8F%AF%E6%94%B6-%E5%BF%AB%E5%85%85%E5%99%A8-%E5%85%85%E9%9B%BB%E5%99%A8-%E5%85%85%E9%9B%BB%E9%A0%AD-%E5%85%AC%E5%8F%B8%E8%B2%A8-i.12776019.56553032494",
+            "snippet": "這款 Mcdodo 67W GaN 快充器具備 高功率、多埠輸出、GaN 高效電力轉換、輕巧便攜、全球電壓支援 的綜合優點，能滿足現代多裝置使用習慣且提升充電效率。整體而言，它是一顆性價比高、實用性強的多埠快充器具，適合大多數需要快充與出門攜帶的人選擇。 購買 Mcdodo 麥多多 67W GaN 氮化鎵 3孔(2C+1A ..."
+          },
+          {
+            "title": "Mcdodo 麥多多 67W GaN 氮化鎵 3孔 (2C+1A) 插腳可收 快充器 充電器 充電頭 公司貨",
+            "url": "https://shopee.tw/Mcdodo-%E9%BA%A5%E5%A4%9A%E5%A4%9A-67W-GaN-%E6%B0%AE%E5%8C%96%E9%8E%B5-3%E5%AD%94(2C-1A)-%E6%8F%92%E8%85%B3%E5%8F%AF%E6%94%B6-%E5%BF%AB%E5%85%85%E5%99%A8-%E5%85%85%E9%9B%BB%E5%99%A8-%E5%85%85%E9%9B%BB%E9%A0%AD-%E5%85%AC%E5%8F%B8%E8%B2%A8-i.12529630.48651931615",
+            "snippet": "台灣公司貨 全新未拆封 有 黑色 白色可選 全新mini款體積 進化升級GaN5.0、傳導更快、發熱量更低 體積比前一代同功率GaN充電器更小、重量更輕 全電壓設計100-240V，各國旅遊皆適用 BSMI許可證號: R35188 尺寸：6*3.7*3.2cm 單孔輸出功率： Type-C1=67W Type-C2=67W USB-A=30W 多孔同時使用輸出功率： Type-C1+Type-C2 輸出 ..."
+          }
+        ]
+      },
+      "ads": {
+        "query": "麥多多 67W 氮化鎵3孔(2C+1A) 充電頭 廣告 開箱 充電器",
+        "httpStatus": 200,
+        "results": [
+          {
+            "title": "Mcdodo 麥多多 GaN氮化鎵67W 3孔 2C1A mini 充快充器-雙色可選支援筆電/平板/Switch/手機 快充",
+            "url": "https://24h.pchome.com.tw/prod/DYBA0X-1900JAE6H",
+            "snippet": "$369 $799 P幣 即將開賣 最高折300 Mcdodo 麥多多 67W GaN氮化鎵3孔 (2C+1A) 插腳可收 快充器_支援筆電/平板/Switch/手機 $599 $1,590 P幣 折扣 多裝備一站式極速滿電 ANKER 授權直營 A2683 Prime 桌面充電器 六孔 GaN 200W 氮化鎵 (4C2A/可充手機/平板/筆電/Switch) $2,490 $2,990 P幣 滿額贈"
+          },
+          {
+            "title": "67W GaN氮化鎵3孔 (2C+1A) 插腳可收 快充器_支援筆電/平板/Switch/手機",
+            "url": "https://24h.pchome.com.tw/prod/DYBD00-1900HDP51",
+            "snippet": "Mcdodo 麥多多 67W GaN氮化鎵3孔 (2C+1A) 插腳可收 快充器_支援筆電/平板/Switch/手機,全新mini款體積 進化升級GaN5.0、傳導更快、發熱量更低! ;體積比前一代同功率GaN充電器更小、重量更輕!"
+          },
+          {
+            "title": "Mcdodo 麥多多 67W GaN 氮化鎵 3孔 (2C+1A) 插腳可收 快充器 充電器 充電頭 公司貨",
+            "url": "https://shopee.tw/Mcdodo-%E9%BA%A5%E5%A4%9A%E5%A4%9A-67W-GaN-%E6%B0%AE%E5%8C%96%E9%8E%B5-3%E5%AD%94(2C-1A)-%E6%8F%92%E8%85%B3%E5%8F%AF%E6%94%B6-%E5%BF%AB%E5%85%85%E5%99%A8-%E5%85%85%E9%9B%BB%E5%99%A8-%E5%85%85%E9%9B%BB%E9%A0%AD-%E5%85%AC%E5%8F%B8%E8%B2%A8-i.12529630.48651931615",
+            "snippet": "台灣公司貨 全新未拆封 有 黑色 白色可選 全新mini款體積 進化升級GaN5.0、傳導更快、發熱量更低 體積比前一代同功率GaN充電器更小、重量更輕 全電壓設計100-240V，各國旅遊皆適用 BSMI許可證號: R35188 尺寸：6*3.7*3.2cm 單孔輸出功率： Type-C1=67W Type-C2=67W USB-A=30W 多孔同時使用輸出功率： Type-C1+Type-C2 輸出 ..."
+          },
+          {
+            "title": "Mcdodo 麥多多 67W GaN 氮化鎵 3孔 (2C+1A) 插腳可收 快充器 充電器 充電頭 公司貨",
+            "url": "https://shopee.tw/Mcdodo-%E9%BA%A5%E5%A4%9A%E5%A4%9A-67W-GaN-%E6%B0%AE%E5%8C%96%E9%8E%B5-3%E5%AD%94(2C-1A)-%E6%8F%92%E8%85%B3%E5%8F%AF%E6%94%B6-%E5%BF%AB%E5%85%85%E5%99%A8-%E5%85%85%E9%9B%BB%E5%99%A8-%E5%85%85%E9%9B%BB%E9%A0%AD-%E5%85%AC%E5%8F%B8%E8%B2%A8-i.12776019.56553032494",
+            "snippet": "這款 Mcdodo 67W GaN 快充器具備 高功率、多埠輸出、GaN 高效電力轉換、輕巧便攜、全球電壓支援 的綜合優點，能滿足現代多裝置使用習慣且提升充電效率。整體而言，它是一顆性價比高、實用性強的多埠快充器具，適合大多數需要快充與出門攜帶的人選擇。 購買 Mcdodo 麥多多 67W GaN 氮化鎵 3孔(2C+1A ..."
+          },
+          {
+            "title": "【Mcdodo】Mcdodo 充電器 麥多多 GaN 67W 氮化鎵快充 A+C 充電器 伸縮線充電器 數顯充電器 三孔快充頭",
+            "url": "https://www.momoshop.com.tw/TP/TP0003408/goodsDetail/TP00034080001419",
+            "snippet": "推薦【Mcdodo】Mcdodo 充電器 麥多多 GaN 67W 氮化鎵快充 A+C 充電器 伸縮線充電器 數顯充電器 三孔快充頭momo購物網總是優惠便宜好價格,值得推薦!"
+          },
+          {
+            "title": "Mcdodo 67w的價格推薦 - 2026年6月 | 比價比個夠BigGo",
+            "url": "https://biggo.com.tw/s/Mcdodo%2067w/",
+            "snippet": "Mcdodo 67w價格與詳細規格比較，共142筆。還有Mcdodo 65w。現貨推薦與歷史價格一站比價，全網最便宜都在 BigGo!"
+          }
+        ]
+      },
+      "reviews": {
+        "query": "麥多多 67W 氮化鎵3孔(2C+1A) 充電頭 評價 缺點 過熱",
+        "httpStatus": 200,
+        "results": [
+          {
+            "title": "67W氮化鎵快充只要418元 便宜治百病 買過好用才推薦 不用搶就能買 #充電器 (240813) - Cool3c",
+            "url": "https://www.cool3c.com/article/240813",
+            "snippet": "現在不少手機、筆電都支援高功率快速充電，但若你還是在用45W以下的充電器，或是充電時經常多個裝置一起充電，那麼建議還是買67W以上的快充才能真的「充得快」。Mcdodo這款67W氮化鎵PD快充我已使用一段時間，體積小、1A2C輸出埠使用彈性大，最重要的是價格便宜，特價才418元，買來備用都划算 ..."
+          },
+          {
+            "title": "67W氮化鎵快充特價388元 最便宜的67W快充、1A2C輸出、黑白色都有 #充電器 (244408) - Cool3c",
+            "url": "https://www.cool3c.com/article/244408",
+            "snippet": "這整年下來看了不少67W的快充，目前看來最便宜就是388元，且這價格應該也是市場最低價，因此有興趣可以直接買不吃虧，我自己也買過一樣的商品並使用了數個月，對它的價格與功能很滿意。Mcdodo這款是67W氮化鎵快充，支援3個輸出介面包括1個USB Type-A與2個USB Type-C，體積重量適中帶出門很方便 ..."
+          },
+          {
+            "title": "拆解报告：Mcdodo麦多多67W 2C1A迷你氮化镓充电器CH-145",
+            "url": "https://www.chongdiantou.com/archives/213714.html",
+            "snippet": "充电器具备2C1A接口，两个USB-C口支持功率盲插，支持67W输出功率，USB-A口支持30W输出功率，并且支持功率自动分配功能。 下面充电头网就对麦多多这款67W迷你氮化镓充电器进行拆解，看看内部的用料和设计。 麦多多67W迷你氮化镓充电器开箱"
+          },
+          {
+            "title": "67W GaN氮化鎵3孔 (2C+1A) 插腳可收 快充器_支援筆電/平板/Switch/手機",
+            "url": "https://24h.pchome.com.tw/prod/DYBD00-1900HDP51",
+            "snippet": "Mcdodo 麥多多 67W GaN氮化鎵3孔 (2C+1A) 插腳可收 快充器_支援筆電/平板/Switch/手機,全新mini款體積 進化升級GaN5.0、傳導更快、發熱量更低! ;體積比前一代同功率GaN充電器更小、重量更輕!"
+          },
+          {
+            "title": "Mcdodo 麥多多 GaN氮化鎵67W 3孔 2C1A mini 充快充器-雙色可選支援筆電/平板/Switch/手機 快充",
+            "url": "https://24h.pchome.com.tw/prod/DYBA0X-1900JAE6H",
+            "snippet": "$369 $799 P幣 即將開賣 最高折300 Mcdodo 麥多多 67W GaN氮化鎵3孔 (2C+1A) 插腳可收 快充器_支援筆電/平板/Switch/手機 $599 $1,590 P幣 折扣 多裝備一站式極速滿電 ANKER 授權直營 A2683 Prime 桌面充電器 六孔 GaN 200W 氮化鎵 (4C2A/可充手機/平板/筆電/Switch) $2,490 $2,990 P幣 滿額贈"
+          },
+          {
+            "title": "Mcdodo台灣麥多多｜三孔 GaN氮化鎵67W快充充電器 【戰皇系列】",
+            "url": "https://www.youtube.com/watch?v=OvHRNYUJlxM",
+            "snippet": "麥多多推出 GaN氮化鎵67W充電器 台灣官方公司貨，安規黑科技充電器 小到尖叫，顛覆傳統 迷你體積｜筆記型電腦快充｜67W大功率｜兼容多種快充 氮 ..."
+          }
+        ]
+      },
+      "tiktok": {
+        "query": "TikTok 67W GaN charger 3 port review",
+        "httpStatus": 200,
+        "results": [
+          {
+            "title": "Anker Prime 67W USB-C Charger, 3-Port Compact PPS with GaN, For MacBook ...",
+            "url": "https://shop.tiktok.com/us/pdp/anker-prime-67w-gan-usb-c-charger-with-3-ports-for-macbook-iphone/1729419439209418832",
+            "snippet": "Buy Anker Prime 67W USB-C Charger, 3-Port Compact PPS with GaN, For MacBook, Pixelbook, iPad, iPhone 15 Pro, Apple Watch, and More on TikTok Shop. Discover great prices on Adapters and get free shipping on eligible items."
+          },
+          {
+            "title": "I tested the 3 most popular ~67W 3 port chargers to find out ... - Reddit",
+            "url": "https://www.reddit.com/r/onebag/comments/1dqb6tf/i_tested_the_3_most_popular_67w_3_port_chargers/",
+            "snippet": "15 votes, 45 comments. I tested the 3 most popular ~67W 3 port chargers to find out which is best! (TLDR, buy the MUCH cheaper ~$30 67W Anker Gan…"
+          },
+          {
+            "title": "I tested the 3 most popular ~67W 3 port chargers to find out ... - Reddit",
+            "url": "https://www.reddit.com/r/TravelHacks/comments/1dqb522/i_tested_the_3_most_popular_67w_3_port_chargers/",
+            "snippet": "I tested the 3 most popular ~67W 3 port chargers to find out which is best! (TLDR, buy the MUCH cheaper ~$30 67W Anker Gan non-Prime A2674. You can…"
+          },
+          {
+            "title": "Anker Prime 67W Charger review: Three ports with power",
+            "url": "https://www.macworld.com/article/2071276/anker-prime-735-charger-review.html",
+            "snippet": "The Anker Prime 67W Charger is very compact yet still supports three connections with fast charging speeds and it maintains a proper operating temperature. You get good performance for the price ..."
+          },
+          {
+            "title": "Ultimate 67W GaN Charger Review! Fast Charging for iPhone, MacBook ...",
+            "url": "https://www.youtube.com/watch?v=K1hvL2LlwHw",
+            "snippet": "In this video, I review the 67W 3-Port GaN Fast Wall Charger Block featuring: 🔋 2 USB-C & 1 USB-A Ports 🔌 Detachable Outlet with 5ft Nylon Extension Cord ⚡ Fast Charging for iPhone ..."
+          },
+          {
+            "title": "Anker Prime 67W Fast Charger REVIEW 3 Reasons to Buy",
+            "url": "https://www.youtube.com/watch?v=uKWYg8Tnis4",
+            "snippet": "Anker Prime 67W USB C Charger, Anker GaN 3-Port Compact Fast PPS Wall Charger, For MacBook Pro/Air, Pixelbook, iPad Pro, iPhone 15/14/Pro, Galaxy S23/S22, No..."
+          }
+        ]
+      },
+      "amazon": {
+        "query": "Amazon 65W 67W GaN charger reviews common complaints",
+        "httpStatus": 200,
+        "results": [
+          {
+            "title": "I tested the 3 most popular ~67W 3 port chargers to find out ... - Reddit",
+            "url": "https://www.reddit.com/r/onebag/comments/1dqb6tf/i_tested_the_3_most_popular_67w_3_port_chargers/",
+            "snippet": "15 votes, 45 comments. I tested the 3 most popular ~67W 3 port chargers to find out which is best! (TLDR, buy the MUCH cheaper ~$30 67W Anker Gan…"
+          },
+          {
+            "title": "I tested the 3 most popular ~67W 3 port chargers to find out ... - Reddit",
+            "url": "https://www.reddit.com/r/TravelHacks/comments/1dqb522/i_tested_the_3_most_popular_67w_3_port_chargers/",
+            "snippet": "This is a Fakespot Reviews Analysis bot. Fakespot detects fake reviews, fake products and unreliable sellers using AI. Here is the analysis for the Amazon product reviews: Name: 67W USB-C Plug, Anker 335 Charger, PIQ 3.0 Compact and Foldable Fast Charger, for iPhone 14/14 Plus/14 Pro/14 Pro Max, MacBook Pro, iPad, Galaxy, Pixel, and More (Cable Included) Company: Visit the Anker Store Amazon ..."
+          },
+          {
+            "title": "Amazon.com: 65w Gan Charger",
+            "url": "https://www.amazon.com/65w-gan-charger/s?k=65w+gan+charger",
+            "snippet": "Amazon Basics 65W One-Port GaN USB-C Wall Charger with Power Delivery PD 3.0, Foldable Plug, Portable, Fast Charging for Laptops, Tablets & Phones, Black 2K+ bought in past month"
+          },
+          {
+            "title": "Best 65W USB-C GaN Chargers | Universal Laptop Power Bricks",
+            "url": "https://www.faceofit.com/best-65w-usb-c-gan-chargers/",
+            "snippet": "Searching for the best 65W USB-C GaN charger? We tested top models from Anker, UGREEN, and more to find the fastest, most portable universal charger for your laptop, phone, and tablet in 2025."
+          },
+          {
+            "title": "The best GaN chargers of 2026: Expert tested | ZDNET",
+            "url": "https://www.zdnet.com/article/best-gan-charger/",
+            "snippet": "We tested the best gallium nitride, or GaN, chargers for your smartphone from brands like Ugreen and Anker that combine speed and reliability."
+          },
+          {
+            "title": "65W Flat GaN USB C Charger, Dual-Port Fast Wall Charger with ... - Amazon",
+            "url": "https://www.amazon.com/Charger-Dual-Port-Foldable-Compact-Adapter/dp/B0DFXYBCWW",
+            "snippet": "Buy 65W Flat GaN USB C Charger, Dual-Port Fast Wall Charger with PD 3.0 & QC 4.0, Foldable Plug Compact Power Adapter for MacBook Pro/Air, iPhone 16, iPad Pro, Samsung Galaxy S24, Steam Deck & More: Wall Chargers - Amazon.com FREE DELIVERY possible on eligible purchases"
+          }
+        ]
+      },
+      "reddit": {
+        "query": "site:reddit.com 65W GaN charger heat multi port review",
+        "httpStatus": 200,
+        "results": [
+          {
+            "title": "Buy 250w charger GaN with free shipping on AliExpress",
+            "url": "https://duckduckgo.com/y.js?ad_domain=aliexpress.com&ad_provider=bingv7aa&ad_type=txad&click_metadata=GgiszmtzyX%2D5PVwY%2Dy2UFKPy%2DpPH%2DXOyu3n%2D9iU7cUL_ThwkYSGKVMadESCjs7UcptE47cF%2DFL5XMytQshngwAA8IOkAWpjy0RepoRiSiMgiZXu8PTK_4D8LgFJ%2DIb1sLvxMopym6YUbO34Sw6SjGzG02AK3M9u0UoFIMUdIG2Q.RIPUyoj29c64JSBwYkv4sg&rut=975b9c89b523762bb55012fd974ee26aedf91399825aa039ae606fa1681d0df0&u3=https%3A%2F%2Fwww.bing.com%2Faclick%3Fld%3De8yvLPeVQEWLq5NSBvAcARVzVUCUyNg1dLTo1J0Wa8fJQMiVY85clGvoavM9lkxy9bYRFn8Er15mjo3vZip0f_LluYkXEtkSQCV4HMd7WTUCE_2n8SSojVeaeUIfZ9ICTQeqXm6ClTyuY_m1fuXoAmuIcPeISozjlL_FXn7BpwGPrrcxdLgMrWYNf4llc5SgzNP9kwm8RguIy1XXx7jXf84opstQw%26u%3DaHR0cHMlM2ElMmYlMmZ3d3cuYWxpZXhwcmVzcy5jb20lMmZ3JTJmd2hvbGVzYWxlLTI1MHctY2hhcmdlci1HYU4tLmh0bWwlM2ZzcmMlM2RiaW5nJTI2YWxiY2glM2RzZW0lMjZhY250JTNkMzE4ODUyOCUyNmlzZGwlM2R5JTI2YWZmX3Nob3J0X2tleSUzZFVuZU1KWlZmJTI2YWxiY3AlM2Q1NTUwNTcxNjglMjZhbGJhZyUzZDEzMTA2MTkwMDkzNDU2NzglMjZzbG5rJTNkJTI2dHJndCUzZGRhdC0yMzMzNzEzNDMwMjM4MDk0JTI2cGxhYyUzZCUyNmNyZWElM2Q4MTkxMzc0Mzc5NTYzNCUyNm5ldHclM2RzJTI2ZGV2aWNlJTNkYyUyNm10Y3RwJTNkYiUyNnV0bV9zb3VyY2UlM2RCaW5nJTI2dXRtX21lZGl1bSUzZHBwYyUyNnV0bV9jYW1wYWlnbiUzZFNlYXJjaF9EU0FfRU5fT3RoZXJzX1BDX0RvbWFpbl9UQ1BBXzIwMjQwODE5JTI2dXRtX2NvbnRlbnQlM2REb21haW4lMjZ1dG1fdGVybSUzZGFsaWV4cHJlc3MuY29tLTY1VyUyNTIwR2FOJTI1MjBjaGFyZ2VyJTI1MjBoZWF0JTI1MjBtdWx0aSUyNTIwcG9ydCUyNTIwcmV2aWV3JTI2bXNjbGtpZCUzZDViZjI2MGUxZTkwZDE2YTZkOGI1MGFkN2Y4NGY4MTMy%26rlid%3D5bf260e1e90d16a6d8b50ad7f84f8132&vqd=4-165093124737127358569005955376064514655&iurl=%7B1%7DIG%3D6B84989DED24499A976B656C512DC742%26CID%3D3A0B10F4C9A069D5378E078AC870683C%26ID%3DDevEx%2C5038.1",
+            "snippet": "Smarter online shopping from today! AliExpress the biggest online marketplace."
+          },
+          {
+            "title": "快充頭65w-酷澎台灣官網 - 快充頭65w",
+            "url": "https://duckduckgo.com/y.js?ad_domain=coupang.com&ad_provider=bingv7aa&ad_type=txad&click_metadata=Gq2Mr5xb3KAM9N0Lrm6NFlX9cddBApeA7%2DMkncE88CSBpbmD%2DbRk0whHFSMiMzvkck8kz3%2DY_ly2Lz09ybERNattYUCjAjfYO79mNvX32pFxY0Dk_WuCuRPgb9jF7mzOMukKmIjD7QFxdtffwof3pevTPWlqaGzkOB5b5TJ%2D9Zw.5zkcFKB8ZJews3IhtH8%2D8A&rut=7538426e84eaece5d41bb0a3cbb8b81944642cf31768ef81dcd34ba141539f7a&u3=https%3A%2F%2Fwww.bing.com%2Faclick%3Fld%3De8ZA9mtJkam_uS3meTle5PvDVUCUwRTcDcf8nShcAVMUizrTamC8nIVd8ZBl3ouK6g0U8sLivcm99EMAVQX_PDcBXH_vArsg7cJeDKJbSQw6jhdXzsvERjADcRG4KFuEjylJiNgksG%2De7iYTX9ObGQ7%2DRAyrPulYnpsRN76Kw1hDG9kqvKFkJxx20UasAW9Rsrc0S4Xs4g80g3ENHw9EiXsodYd0Y%26u%3DaHR0cHMlM2ElMmYlMmZjb3VwYW5nLm9uZWxpbmsubWUlMmZ5b3dRJTNmcGlkJTNkeWpzZWFyY2hfaW50JTI2YWZfYWRzZXRfaWQlM2QxMzI4MjEyNzk0NDcyMzk4JTI2YWZfY19pZCUzZDUyMzg5MTkxNyUyNmFmX2NoYW5uZWwlM2RzJTI2YWZfa2V5d29yZHMlM2QlZTUlYmYlYWIlZTUlODUlODUlZTklYTAlYWQ2NXclMjZhZl9zdWJfc2l0ZWlkJTNkJTI2YWZfc2l0ZWlkJTNkcyUyNmFmX3N1YjUlM2RZU0FEU1JQJTI2aXNfcmV0YXJnZXRpbmclM2R0cnVlJTI2YWZfcmVlbmdhZ2VtZW50X3dpbmRvdyUzZDdkJTI2YWZfY2xpY2tfbG9va2JhY2slM2Q3ZCUyNmFmX3IlM2RodHRwcyUyNTNBJTI1MkYlMjUyRmxpbmsudHcuY291cGFuZy5jb20lMjUyRmdsJTI1MkZ0dyUyNTJGWVNBRFNSUCUyNTNGcGFnZUtleSUyNTNEJTI1MjVFNSUyNTI1QkYlMjUyNUFCJTI1MjVFNSUyNTI1ODUlMjUyNTg1JTI1MjVFOSUyNTI1QTAlMjUyNUFENjV3JTI1MjZjdGFnJTI1M0QlMjUyNUU1JTI1MjVCRiUyNTI1QUIlMjUyNUU1JTI1MjU4NSUyNTI1ODUlMjUyNUU5JTI1MjVBMCUyNTI1QUQ2NXclMjUyNmxwdGFnJTI1M0QlMjUyNUU1JTI1MjVCRiUyNTI1QUIlMjUyNUU1JTI1MjU4NSUyNTI1ODUlMjUyNUU5JTI1MjVBMCUyNTI1QUQ2NXclMjUyNnNwZWMlMjUzRDEwMzA0MDAxJTI1MjZjYW1wYWlnbmlkJTNkNTIzODkxOTE3JTI1MjZhZGdyb3VwaWQlM2QxMzI4MjEyNzk0NDcyMzk4JTI1MjZuZXR3b3JrJTNkcyUyNm1zY2xraWQlM2RmMjdmODllMjcxMDMxODJkN2EyNmUzZDQ2MDQxODYyYQ%26rlid%3Df27f89e27103182d7a26e3d46041862a&vqd=4-28744929902585790606081356390892251789&iurl=%7B1%7DIG%3D6B84989DED24499A976B656C512DC742%26CID%3D3A0B10F4C9A069D5378E078AC870683C%26ID%3DDevEx%2C5041.1",
+            "snippet": "精選熱門商品，嚴格把關品質，滿足日常每個需求，立即下單，享受高效生活. 包羅國內外數百萬選品，低價、免運，隔日出貨直送到府"
+          },
+          {
+            "title": "Best 65w GaN chargers with USB-A and C ports and international ... - Reddit",
+            "url": "https://www.reddit.com/r/onebag/comments/120s8k8/best_65w_gan_chargers_with_usba_and_c_ports_and/",
+            "snippet": "I'm updating my charger set up but am overwhelmed with all the options. I would use it to charge my HP laptop, phone, Kindle, and headphones. Ideally I'm looking for: • 2 or 3 ports • USB-A and USB-C ports • small dimensions • lightweight • international adapters (UK, EU, and AU at least) that are included or can be added I've come across Minix, INVZI, Anker, and UGREEN, but ..."
+          },
+          {
+            "title": "One 65W charger to rule them all. : r/onebag - Reddit",
+            "url": "https://www.reddit.com/r/onebag/comments/zvkx43/one_65w_charger_to_rule_them_all/",
+            "snippet": "I've been using the UGREEN 65 W GaN charger on my last couple of trips. It has two usb c and one usb a. Never had a problem with it getting too hot. I don't know how exactly it compares to yours but having any ~65W GaN charger in your kit is a must have in my eyes."
+          },
+          {
+            "title": "Recommendations for a reliable 65W PD (or more) multiport charger ...",
+            "url": "https://www.reddit.com/r/UsbCHardware/comments/rloykv/recommendations_for_a_reliable_65w_pd_or_more/",
+            "snippet": "I got the 65W Baseus GaN charger. It has 1 USB-C with 65W, one USB-C with 30W and a USB-A. So far I'm quite happy with it. Doesn't get too warm. Got it for a year now, I think. No idea what the official name is but when you search for \"BASEUS 65W GAN FAST CHARGER QC 4.0 3.0 USB TYPE-C PD\" you'll find it. That's how they call it on the baseus site."
+          },
+          {
+            "title": "One GaN charger to rule them all? : r/UsbCHardware - Reddit",
+            "url": "https://www.reddit.com/r/UsbCHardware/comments/16rzn1o/one_gan_charger_to_rule_them_all/",
+            "snippet": "26 votes, 75 comments. Any recommendations on a 4-port (or more), high power delivery, USB-C GaN charger for simultaneous charging of multiple…"
+          }
+        ]
+      }
+    }
+  }
+}
